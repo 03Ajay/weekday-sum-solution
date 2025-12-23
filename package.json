@@ -1,0 +1,14 @@
+{
+  "name": "weekday-sum-solution",
+  "version": "1.0.0",
+  "description": "Efficient weekday sum solution with tests.",
+  "main": "src/weekdaySum.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
